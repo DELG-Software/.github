@@ -21,6 +21,8 @@ Creemos que la tecnología debe adaptarse a los procesos de cada negocio, no al 
 | [**DELG Chat**](https://chat.delg.dev) | Asistente de IA conversacional para escritura, análisis y contenido. |
 | [**DELG Code**](https://code.delg.dev) | Agente de IA que planifica y escribe código sobre tu propio proyecto. |
 | [**DELGMark**](https://delgmark.delg.dev) | Benchmark multicategórico que mide LLMs en tareas reales de ingeniería de software. |
+| [**DELG Pass**](https://pass.delg.dev) | El gestor de contraseñas que no puede leer tus contraseñas. Todo se cifra en tu dispositivo antes de sincronizarse. Ni siquiera DELG Pass puede abrir tu bóveda. |
+| [**BytePoint**](https://bytepoint.mx) | Tienda de tecnología para empresas y público en general. |
 
 ---
 
